@@ -1,0 +1,28 @@
+# Frontend dependencies and generated files
+node_modules/
+dist/
+frontend-backup/
+
+# Java / Maven generated files
+target/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secrets.properties
+
+# Logs
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
