@@ -15,7 +15,8 @@ module.exports = (env, argv) => {
     entry: './src/main.jsx',
     output: {
       path: path.resolve(__dirname, 'dist'),
-      publicPath: '/',
+      publicPath: isProd ? '/eventflow/' : '/',
+        //  publicPath: '/',
       filename: isProd ? 'assets/js/[name].[contenthash:8].js' : 'assets/js/[name].js',
       chunkFilename: isProd ? 'assets/js/[name].[contenthash:8].js' : 'assets/js/[name].js',
       assetModuleFilename: 'assets/media/[name].[hash:8][ext]',
